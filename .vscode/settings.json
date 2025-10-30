@@ -1,0 +1,13 @@
+{
+    "python.formatting.provider": "black",
+    "editor.formatOnSave": true,
+    "[python]": {
+      "editor.defaultFormatter": "ms-python.black-formatter"
+    },
+    "ruff.enable": true,
+    "ruff.lint.args": ["--fix"],
+    "editor.codeActionsOnSave": {
+      "source.organizeImports.ruff": true
+    }
+  }
+  
